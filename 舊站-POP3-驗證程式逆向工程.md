@@ -1,5 +1,7 @@
 這是舊站用來進行 POP3 驗證的程式
 
+**更新：**已經找到來源碼
+
 ## 字串
 `luit -encoding BIG5 strings --encoding=S pop3.cgi`
 
