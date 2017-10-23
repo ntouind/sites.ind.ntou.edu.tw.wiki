@@ -1,5 +1,5 @@
 1. 我們所有服務會用到的第三方軟體都安裝在 `/opt` 目錄底下
-1. 為了變於開發不用以 root 身份操作，我們建一個專門用來做這件事的 `site-admin` 群組並將自己以及有相同需要的管理員加進去
+1. 為了便於開發不用以 root 身份操作，我們建一個專門用來做這件事的 `site-admin` 群組並將自己以及有相同需要的管理員加進去
     1. [使用者管理 - 新增讓管理員可以更方便管理網站（例如編輯 /opt 底下維護的的第3方軟體）的 `site-admin` 群組 · ntouind/sites.ind.ntou.edu.tw-etckeeper@506adf6](https://github.com/ntouind/sites.ind.ntou.edu.tw-etckeeper/commit/506adf6562f824b3fe37251ffdd92add992c80ba)
     1. [使用者管理 - 將我自己加入 `site-admin` 群組 · ntouind/sites.ind.ntou.edu.tw-etckeeper@fcdafdd](https://github.com/ntouind/sites.ind.ntou.edu.tw-etckeeper/commit/fcdafdd07dd61995a2426912ee67c780028ff206)
     1. `sudo chown --changes root:site-admin /opt`
